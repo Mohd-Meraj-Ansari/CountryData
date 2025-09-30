@@ -39,7 +39,7 @@ function createCard() {
     div1.classList.add("g-0");
 
     let div2 = document.createElement("div");
-    div2.classList.add("col-5");
+    div2.classList.add("col-4");
 
     let img = document.createElement("img");
     img.setAttribute("src", country.flags.png);
@@ -52,7 +52,7 @@ function createCard() {
     div2.append(img);
 
     let div3 = document.createElement("div");
-    div3.classList.add("col-7");
+    div3.classList.add("col-8");
 
     let div4 = document.createElement("div");
     div4.classList.add("card-body");
